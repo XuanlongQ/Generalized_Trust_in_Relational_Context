@@ -1,0 +1,4 @@
+Comparison,MGM M (SD),EBICglasso M (SD),MGM permutation test
+Within-country temporal,.817 (.116),.836 (.079),p<.001
+"Cross-country, Wave 6",.786 (.090),.766 (.101),p<.001
+"Cross-country, Wave 7",.781 (.102),.781 (.093),p<.001

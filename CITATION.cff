@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Cite the associated article and add the repository DOI once assigned. Checked main manuscript/revised appendix synchronized; main Figures1-5 are EPS."
+title: "Generalized Trust in Relational Context: Structural Correspondence and Localized Change across 41 Countries — Replication materials"
+authors:
+  - family-names: Qin
+    given-names: Xuanlong
+type: software
+version: "R2-EPS-checked"

@@ -1,0 +1,21 @@
+Appendix C addendum: structural correspondence, MGM vs EBICglasso
+==================================================================
+
+Seed 20260913, 10000 permutations (GT fixed).
+
+--- TableC1: three H1 statistics, per estimator ---
+                     Comparison                   Unit  MGM mean r  MGM SD  EBICglasso mean r  EBICglasso SD  MGM perm null M  MGM perm null SD MGM p (Holm)
+Within-country temporal (W6-W7) 41 country comparisons       0.817   0.116              0.836          0.079            0.034             0.037      < 0.001
+    Cross-country within Wave 6      820 country pairs       0.786   0.090              0.766          0.101            0.057             0.008      < 0.001
+    Cross-country within Wave 7      820 country pairs       0.781   0.102              0.781          0.093            0.016             0.008      < 0.001
+
+--- TableC2: estimator agreement (what ".88" referred to) ---
+                                  Quantity                         Statistic  MGM vs EBICglasso
+           GT-Stranger edge weight, Wave 6            Country-level r (N=41)              0.784
+           GT-Stranger edge weight, Wave 7            Country-level r (N=41)              0.905
+                GT-Stranger change (W7-W6)            Country-level r (N=41)              0.808
+Within-country temporal similarity (W6-W7)            Country-level r (N=41)              0.737
+              Full 21-edge network, Wave 6 Mean per-country r (41 countries)              0.908
+              Full 21-edge network, Wave 7 Mean per-country r (41 countries)              0.923
+
+Raw MGM permutation p-values (pre-Holm): 0.0001, 0.0001, 0.0001

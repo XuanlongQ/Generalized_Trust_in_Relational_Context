@@ -1,0 +1,22 @@
+{
+  "status": "checked_main_appendix_EPS_release",
+  "checked_main_manuscript": "Revision_r2_clean_checked.docx",
+  "checked_appendix": "Supplementary (online)_revised.docx",
+  "manuscript_numeric_checks": {
+    "pass": 31,
+    "mismatch": 0
+  },
+  "supplementary_checks": {
+    "pass": 132
+  },
+  "independent_estimation_checks": {
+    "pass": 13
+  },
+  "main_EPS_checks": {
+    "pass": 5
+  },
+  "mapped_figures": 11,
+  "respondent_data_included": false,
+  "historical_full_respondent_bootstrap_rerun": false,
+  "scope": "docs/VALIDATION.md"
+}

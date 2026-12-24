@@ -1,0 +1,12 @@
+manuscript_figure,script,input,output
+Figure 1,source asset,reference/figures/Figure1_editable.pptx,outputs/figures/Figure1.eps
+Figure 2,code/figure2.py,country_edge_weights_weighted.csv,outputs/figures/Figure2.eps
+Figure 3,code/figure3.py,country_edge_weights_weighted.csv,outputs/figures/Figure3.eps
+Figure 4,code/figure4.py,country_edge_weights_weighted.csv,outputs/figures/Figure4.eps
+Figure 5,code/figure5.py,gt_stranger_bootstrap_ci.csv,outputs/figures/Figure5.eps
+Figure D1,code/figures_D.py,country_edge_weights_three_wave.csv,outputs/figures/FigureD1.pdf
+Figure D2,code/figures_D.py,country_edge_weights_three_wave.csv,outputs/figures/FigureD2.pdf
+Figure D3,code/figures_D.py,country_coverage.csv,outputs/figures/FigureD3.pdf
+Figure E1,code/figureE1.py,country_edge_weights_weighted.csv,outputs/figures/FigureE1.pdf
+Figure F1,code/appendix_F_permutation.py,country_edge_weights_weighted.csv,outputs/figures/FigureF1.pdf
+Figure G1,code/appendix_G_radius.py,delhey_country_wave_regressions.csv;country_edge_weights_weighted.csv,outputs/figures/FigureG1.pdf

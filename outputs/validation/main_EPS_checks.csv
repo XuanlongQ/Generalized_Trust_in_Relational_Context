@@ -1,0 +1,6 @@
+figure,file,bytes,bounding_box,raster_image_operators,status
+1,outputs/figures/Figure1.eps,380399,0.0 0.0 959.0 540.0,0,PASS
+2,outputs/figures/Figure2.eps,127879,0.0 0.0 713.0 497.0,0,PASS
+3,outputs/figures/Figure3.eps,144832,0.0 0.0 708.0 857.0,0,PASS
+4,outputs/figures/Figure4.eps,151130,0.0 0.0 998.0 445.0,0,PASS
+5,outputs/figures/Figure5.eps,245846,0.0 0.0 1217.0 549.0,0,PASS

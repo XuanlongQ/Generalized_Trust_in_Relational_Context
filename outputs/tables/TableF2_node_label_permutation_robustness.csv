@@ -1,0 +1,4 @@
+Comparison,Observed mean r,Permutation mean,Null SD,95% null interval,p (raw),p (Holm)
+Within-country (W6-W7),0.84,-0.001,0.037,"[-0.071, 0.073]",< 0.001,< 0.001
+Cross-country (W6),0.77,-0.0,0.008,"[-0.013, 0.018]",< 0.001,< 0.001
+Cross-country (W7),0.78,-0.0,0.008,"[-0.013, 0.019]",< 0.001,< 0.001

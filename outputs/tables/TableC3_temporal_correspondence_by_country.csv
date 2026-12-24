@@ -1,0 +1,42 @@
+country,temporal_r_mgm,temporal_r_ebicglasso
+Argentina,0.932,0.898
+Australia,0.937,0.936
+Armenia,0.736,0.847
+Brazil,0.536,0.729
+Chile,0.811,0.773
+China,0.856,0.844
+Taiwan,0.681,0.814
+Colombia,0.708,0.846
+Cyprus,0.946,0.956
+Ecuador,0.731,0.798
+Germany,0.773,0.902
+Hong Kong,0.769,0.786
+India,0.735,0.687
+Iraq,0.867,0.821
+Japan,0.887,0.894
+Kazakhstan,0.854,0.799
+Jordan,0.804,0.871
+South Korea,0.729,0.665
+Kyrgyzstan,0.75,0.778
+Lebanon,0.722,0.789
+Libya,0.733,0.791
+Malaysia,0.706,0.791
+Mexico,0.932,0.925
+Morocco,0.848,0.819
+Netherlands,0.882,0.924
+Nigeria,0.853,0.854
+Pakistan,0.761,0.753
+Peru,0.746,0.82
+Philippines,0.96,0.767
+Romania,0.948,0.911
+Russia,0.959,0.968
+Singapore,0.928,0.926
+Zimbabwe,0.85,0.843
+Thailand,0.853,0.879
+Tunisia,0.916,0.794
+Turkey,0.861,0.901
+Ukraine,0.826,0.888
+Egypt,0.419,0.636
+United States,0.945,0.948
+Uruguay,0.839,0.799
+Uzbekistan,0.96,0.904

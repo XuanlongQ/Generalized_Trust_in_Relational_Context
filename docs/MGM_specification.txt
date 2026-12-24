@@ -1,0 +1,4 @@
+mgm version 1.2.15
+type=c,g,g,g,g,g,g; level=2,1,1,1,1,1,1; GT=original-1 (0 trust,1 careful); targets original 1-4
+weights=original survey weights, passed directly to mgm; k=2; EBIC gamma=.5; AND; threshold=LW
+binarySign=TRUE; scale=TRUE; signed adjacency=wadj*signs; not identical to a partial correlation or an ordinal-link model

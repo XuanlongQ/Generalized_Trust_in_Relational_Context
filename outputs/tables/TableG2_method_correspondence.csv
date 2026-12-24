@@ -1,0 +1,8 @@
+Comparison,Pearson r,Pearson p,Spearman rho,Spearman p
+"Delhey radius vs. network contrast (EBICglasso), W6",0.777,< .001,0.859,< .001
+"Delhey radius vs. network contrast (EBICglasso), W7",0.853,< .001,0.875,< .001
+Change: d radius vs. d network contrast (EBICglasso),0.832,< .001,0.82,< .001
+Change: d radius vs. d GT-Stranger edge (EBICglasso),0.33,0.035,0.325,0.038
+"Delhey radius vs. network contrast (partial corr), W6",0.761,< .001,0.837,< .001
+"Delhey radius vs. network contrast (partial corr), W7",0.849,< .001,0.88,< .001
+Change: d radius vs. d network contrast (partial corr),0.827,< .001,0.811,< .001

@@ -1,0 +1,8 @@
+Comparison,Pearson r,p,Spearman ρ,p
+"Radius vs. EBICglasso contrast, W6",.777,< .001,.859,< .001
+"Radius vs. EBICglasso contrast, W7",.853,< .001,.875,< .001
+ΔRadius vs. ΔEBICglasso contrast,.832,< .001,.820,< .001
+ΔRadius vs. ΔGT–Stranger,.330,.035,.325,.038
+"Radius vs. partial-corr. contrast, W6",.761,< .001,.837,< .001
+"Radius vs. partial-corr. contrast, W7",.849,< .001,.880,< .001
+ΔRadius vs. Δpartial-corr. contrast,.827,< .001,.811,< .001

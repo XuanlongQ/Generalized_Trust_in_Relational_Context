@@ -1,0 +1,3 @@
+Figures2-5 PDF previews after EPS export are pixel-identical to the corresponding pre-EPS-release PDF previews (same dimensions, per-channel mean absolute difference 0).
+Figure1 vector conversion was visually inspected using a PDF rendered from the same vector drawing; the original PDF contains no embedded raster images. Mean absolute preview pixel difference from the source is below 0.44/255 per channel.
+EPS structural checks pass: EPSF headers, positive bounding boxes, vector paths and no raster image operators. EPS files were not rasterized.

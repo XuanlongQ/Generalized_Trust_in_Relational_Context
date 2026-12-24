@@ -1,0 +1,7 @@
+Quantity,Statistic,MGM vs EBICglasso
+"GT-Stranger edge weight, Wave 6",Country-level r (N=41),0.784
+"GT-Stranger edge weight, Wave 7",Country-level r (N=41),0.905
+GT-Stranger change (W7-W6),Country-level r (N=41),0.808
+Within-country temporal similarity (W6-W7),Country-level r (N=41),0.737
+"Full 21-edge network, Wave 6",Mean per-country r (41 countries),0.908
+"Full 21-edge network, Wave 7",Mean per-country r (41 countries),0.923

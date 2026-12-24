@@ -1,0 +1,4 @@
+Comparison,Observed r,Permutation M,Null SD,95% null interval,Holm-adjusted p
+Within-country (W6–W7),.84,.043,.040,"[−.033, .122]",< .001
+Cross-country (W6),.77,.054,.009,"[.040, .074]",< .001
+Cross-country (W7),.78,.028,.009,"[.014, .048]",< .001

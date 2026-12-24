@@ -1,0 +1,56 @@
+Appendix G (R1): Delhey et al. (2011) radius replication vs. network analysis
+==========================================================================
+
+82 weighted OLS regressions (41 countries x 2 waves), seed 20260830, 10000 bootstrap/permutation draws.
+
+--- Table G1: Delhey summary ---
+    Measure  W6 mean  W6 SD  W7 mean  W7 SD  W7-W6 mean  CI lower  CI upper p (paired t)  Cohen's d
+  Mean b_in    0.084  0.075    0.093  0.073       0.010    -0.010     0.029        0.345      0.149
+ Mean b_out    0.103  0.077    0.134  0.087       0.031     0.013     0.050        0.002      0.509
+Mean radius    0.510  0.033    0.520  0.038       0.011    -0.004     0.026        0.176      0.215
+
+                              Statistic             Value
+                        Radius range W6     0.428 - 0.579
+                        Radius range W7     0.428 - 0.653
+         Countries with radius increase             22/41
+         Countries with radius decrease             19/41
+     Sign test p (increase vs decrease)             0.755
+      Wilcoxon signed-rank p (W7 vs W6)             0.216
+Sign-flip permutation p (mean d_radius)             0.183
+  Rank stability W6 vs W7: Spearman rho 0.127 (p = 0.429)
+     Rank stability W6 vs W7: Pearson r 0.067 (p = 0.676)
+
+Largest movers (|d radius|):
+country_name  radius_w6  radius_w7  d_radius
+     Germany   0.477364   0.653166  0.175803
+   Singapore   0.545406   0.427958 -0.117448
+   Hong Kong   0.452062   0.547448  0.095387
+     Ukraine   0.512873   0.580179  0.067306
+       Egypt   0.428022   0.494343  0.066321
+
+--- Table G2: method correspondence ---
+                                            Comparison  Pearson r Pearson p  Spearman rho Spearman p
+   Delhey radius vs. network contrast (EBICglasso), W6      0.777    < .001         0.859     < .001
+   Delhey radius vs. network contrast (EBICglasso), W7      0.853    < .001         0.875     < .001
+  Change: d radius vs. d network contrast (EBICglasso)      0.832    < .001         0.820     < .001
+  Change: d radius vs. d GT-Stranger edge (EBICglasso)      0.330     0.035         0.325      0.038
+ Delhey radius vs. network contrast (partial corr), W6      0.761    < .001         0.837     < .001
+ Delhey radius vs. network contrast (partial corr), W7      0.849    < .001         0.880     < .001
+Change: d radius vs. d network contrast (partial corr)      0.827    < .001         0.811     < .001
+
+--- Mean GT-edge change by target (EBICglasso) ---
+edge
+GT-Family              0.0096
+GT-Know                0.0345
+GT-Neighborhood        0.0283
+GT-OtherNationality    0.0250
+GT-OtherReligion      -0.0031
+GT-Stranger            0.0609
+
+--- Step 4: radius-adjusted GT ---
+Wave  Spearman rho (raw vs adjusted ranks)      p  Mean |rank shift| Max rank gain Max rank loss  Rank shifts > 5
+  W6                                 0.994 < .001                0.9     3 (Chile)   -3 (Mexico)                0
+  W7                                 0.995 < .001                0.7 5 (Singapore)    -2 (Japan)                0
+d MeanGT = -0.018 (p = 0.151), d AdjustedGT = -0.005 (p = 0.434), Spearman(dGT, dAdjGT) = 0.843
+
+Saved: TableG1-G4 CSVs, FigureG1 (pdf/png).

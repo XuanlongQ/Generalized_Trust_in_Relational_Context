@@ -1,0 +1,10 @@
+Statistic,Value
+Radius range W6,0.428 - 0.579
+Radius range W7,0.428 - 0.653
+Countries with radius increase,22/41
+Countries with radius decrease,19/41
+Sign test p (increase vs decrease),0.755
+Wilcoxon signed-rank p (W7 vs W6),0.216
+Sign-flip permutation p (mean d_radius),0.183
+Rank stability W6 vs W7: Spearman rho,0.127 (p = 0.429)
+Rank stability W6 vs W7: Pearson r,0.067 (p = 0.676)

@@ -1,0 +1,4 @@
+Comparison,Unit,MGM mean r,MGM SD,EBICglasso mean r,EBICglasso SD,MGM perm null M,MGM perm null SD,MGM p (Holm)
+Within-country temporal (W6-W7),41 country comparisons,0.817,0.116,0.836,0.079,0.034,0.037,< 0.001
+Cross-country within Wave 6,820 country pairs,0.786,0.09,0.766,0.101,0.057,0.008,< 0.001
+Cross-country within Wave 7,820 country pairs,0.781,0.102,0.781,0.093,0.016,0.008,< 0.001
