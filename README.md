@@ -2,9 +2,9 @@
 
 ## Overview
 This project is the official implementation of:
-> **Generalized Trust in Relational Context: Structural Correspondence and Localized Change across 41 Countries **  
+> **Generalized Trust in Relational Context: Structural Correspondence and Localized Change across 41 Countries**  
 > Xuanlong QIN
-> International Journal of Public Opinion Research 
+> *International Journal of Public Opinion Research*
 
 **Author Notes**
 
